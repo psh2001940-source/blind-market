@@ -1,0 +1,18 @@
+{
+  "name": "blind-market",
+  "version": "1.0.0",
+  "description": "숨겨진 규칙 주식 추리 게임 (최대 10인)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sim": "node tools/sim.js 8 300"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.3",
+    "socket.io": "^4.8.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
